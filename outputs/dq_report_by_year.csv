@@ -1,0 +1,5 @@
+year,rows,included,excluded,pct_missing_electricity,negative_energy_rows,pct_estimated_electricity,pct_estimated_gas,meter_alerts,intensity_outliers,unit_mismatches,type_disagreements,same_store_rows,included_elec_mwh,included_fuel_mmbtu,included_gfa_million_ft2
+2022,308,282,26,6.2,0,3.9,3.2,3,7,0,5,124,341876,549776,26.09
+2023,305,274,31,8.2,0,38.7,28.5,10,3,2,6,124,375657,554875,27.41
+2024,414,288,126,27.8,3,22.2,18.8,12,2,0,10,124,400693,680498,28.71
+2025,439,268,171,36.2,0,13.4,10.7,10,7,0,19,124,378617,823764,31.71

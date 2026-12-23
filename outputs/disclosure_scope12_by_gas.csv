@@ -1,0 +1,41 @@
+year,scope_label,gas,metric_tons_gas,t_co2e,note
+2022,Scope 1,CO2,24255.998836910003,24255.998836910003,
+2022,Scope 1,CH4,0.46404944209999965,12.993384378799998,
+2022,Scope 1,N2O,0.04769500955,12.63917753075,
+2022,Scope 2 (location-based),CO2,138650.77287627303,138650.77287627303,
+2022,Scope 2 (location-based),CH4,3.487660399676054,97.65449119092955,
+2022,Scope 2 (location-based),N2O,0.3181206370500956,84.30196881827543,
+2023,Scope 1,CO2,23297.553285864,23297.553285864,
+2023,Scope 1,CH4,0.44963243379999973,12.5897081464,
+2023,Scope 1,N2O,0.04693441323999999,12.437619508600001,
+2023,Scope 2 (location-based),CO2,153213.8612360399,153213.8612360399,
+2023,Scope 2 (location-based),CH4,3.847307501146092,107.72461003209061,
+2023,Scope 2 (location-based),N2O,0.35110043905873534,93.04161635056498,
+2024,Scope 1,CO2,29331.579593082002,29331.579593082002,
+2024,Scope 1,CH4,0.5660066855999997,15.8481871968,
+2024,Scope 1,N2O,0.05906746677,15.65287869405,
+2024,Scope 2 (location-based),CO2,165237.4585860931,165237.4585860931,
+2024,Scope 2 (location-based),CH4,4.1483401868506995,116.15352523181963,
+2024,Scope 2 (location-based),N2O,0.3785956571080178,100.32784913362485,
+2025,Scope 1,CO2,34708.469291428,34708.469291428,
+2025,Scope 1,CH4,0.6993860151999997,19.5828084256,
+2025,Scope 1,N2O,0.07839067618000001,20.7735291877,
+2025,Scope 2 (location-based),CO2,152886.26890318605,152886.26890318605,
+2025,Scope 2 (location-based),CH4,3.812656485831802,106.75438160329048,
+2025,Scope 2 (location-based),N2O,0.34863298335289084,92.38774058851618,
+2022,Scope 1,HFCs,,,Not calculated: no refrigerant or process data in LL84
+2022,Scope 1,PFCs,,,Not calculated: no refrigerant or process data in LL84
+2022,Scope 1,SF6,,,Not calculated: no refrigerant or process data in LL84
+2022,Scope 1,NF3,,,Not calculated: no refrigerant or process data in LL84
+2023,Scope 1,HFCs,,,Not calculated: no refrigerant or process data in LL84
+2023,Scope 1,PFCs,,,Not calculated: no refrigerant or process data in LL84
+2023,Scope 1,SF6,,,Not calculated: no refrigerant or process data in LL84
+2023,Scope 1,NF3,,,Not calculated: no refrigerant or process data in LL84
+2024,Scope 1,HFCs,,,Not calculated: no refrigerant or process data in LL84
+2024,Scope 1,PFCs,,,Not calculated: no refrigerant or process data in LL84
+2024,Scope 1,SF6,,,Not calculated: no refrigerant or process data in LL84
+2024,Scope 1,NF3,,,Not calculated: no refrigerant or process data in LL84
+2025,Scope 1,HFCs,,,Not calculated: no refrigerant or process data in LL84
+2025,Scope 1,PFCs,,,Not calculated: no refrigerant or process data in LL84
+2025,Scope 1,SF6,,,Not calculated: no refrigerant or process data in LL84
+2025,Scope 1,NF3,,,Not calculated: no refrigerant or process data in LL84

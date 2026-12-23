@@ -1,0 +1,6 @@
+step,rows
+01 raw extract,1471
+02 after de-duplication,1466
+"03 clean table (all rows, flagged)",1466
+04 included in inventory,1112
+   excluded by inclusion rules,354

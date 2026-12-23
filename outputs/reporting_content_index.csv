@@ -1,0 +1,43 @@
+framework,disclosure,requirement,status,answer,where
+GRI,305-1 / 102-5,Gross Scope 1 (t CO2e),Reported,"34,749",disclosure_scope12_by_gas.csv
+GRI,305-1 / 102-5,Gases included,Reported,"CO2, CH4, N2O (HFCs, PFCs, SF6, NF3 not calculated)",Section 4
+GRI,305-1-c,Biogenic CO2,Reported,0 (no biomass fuels recorded),Section 3
+GRI,305-1/2-d,"Base year, rationale, base-year emissions",Reported,"2022; first year available; 163,114 t CO2e","Section 1, 3"
+GRI,305-1/2-e,Emission factor and GWP sources,Reported,"EPA GHG Emission Factors Hub 2025 (Tables 1, 7); eGRID2023 rev2 (NYCW); IPCC AR5 GWP-100",factors_applied.csv
+GRI,305-1/2-f,Consolidation approach,Reported,Operational control,Section 1
+GRI,305-1/2-g,Standards and methodology,Reported,GHG Protocol Corporate Standard; Scope 2 Guidance (location-based),README
+GRI,305-2 / 102-6,"Gross Scope 2, location-based",Reported,"153,085",Section 3
+GRI,305-2-b / 102-6,"Gross Scope 2, market-based",Not reported,No contractual-instrument data,Section 7
+GRI,305-4 / 102-8,GHG intensity (Scope 1+2),Reported,6.15 kg CO2e/ft2 (66.2 kg/m2),inventory_summary_by_year.csv
+GRI,305-5 / 102-4,Reductions from initiatives; targets,Not reported,No initiative or target data; change vs. base year shown instead,Section 9
+GRI,302-1 (103 from 2027),Energy consumed within the organization,Reported,"2,161,685 GJ",disclosure_energy.csv
+CDP,7.2,Standard/protocol used,Reported,GHG Protocol Corporate Standard,README
+CDP,7.3,Scope 2 approach,Partial,Location-based reported; market-based not available,Section 3
+CDP,7.4 / 7.4.1,Excluded sources and estimated size,Reported,"Missing-data stores ~15.6% of true total in 2025; refrigerants, fleet not calculated",Section 7
+CDP,7.5,Base year and base-year emissions,Reported,"2022: 163,114 t CO2e",Section 3
+CDP,7.6,Gross global Scope 1,Reported,"34,749",Section 3
+CDP,7.7,Gross global Scope 2,Partial,"153,085 (location-based only)",Section 3
+CDP,7.9,Verification / assurance status,Reported,No third-party verification; internal QC listed,Section 10
+CDP,7.10 / 7.10.1,Change vs. previous year and reasons,Reported,"-3.6% vs 2024, split by cause",disclosure_change_explained.csv
+CDP,7.15.1,Scope 1 by greenhouse gas,Reported,"CO2, CH4, N2O",disclosure_scope12_by_gas.csv
+CDP,7.17.2 / 7.20.2,Scope 1 and 2 by facility,Reported,264 stores,disclosure_by_facility_2025.csv
+CDP,7.30.1,Energy consumption (MWh),Reported,"600,468 MWh",disclosure_energy.csv
+CDP,7.45,Intensity per unit revenue,Partial,Revenue not available; per-ft2 intensity given as additional metric,inventory_summary_by_year.csv
+SASB,CG-MR-130a.1 (1),Total energy consumed (GJ),Reported,"2,161,685",disclosure_energy.csv
+SASB,CG-MR-130a.1 (2),Percentage grid electricity,Reported,59.9%,disclosure_energy.csv
+SASB,CG-MR-130a.1 (3),Percentage renewable,Not reported,Renewable purchases and on-site generation not in LL84,Section 6
+SASB,CG-MR-000.A,Number of retail locations,Reported,264,Section 3
+SASB,CG-MR-000.B,Retail floor area (m2),Reported,"2,837,332",Section 5
+IFRS S2,29(a)(i),Gross Scope 1 and 2 (location-based),Reported,"34,749 / 153,085",Section 3
+IFRS S2,B21-B22,GWP from latest IPCC assessment (AR6),Partial,AR5 used; AR6 changes total by +0.006%,Section 8
+TCFD,Governance (a),Board oversight of climate-related risks and opportunities,Not reported,Company-level information; not in building-energy data,n/a
+TCFD,Governance (b),Management's role in assessing and managing climate risks,Not reported,Company-level information; not in building-energy data,n/a
+TCFD,Strategy (a),"Climate risks and opportunities over short, medium and long term",Not reported,Company-level information; not in building-energy data,n/a
+TCFD,Strategy (b),"Impact on business, strategy and financial planning",Not reported,Company-level information; not in building-energy data,n/a
+TCFD,Strategy (c),Resilience of strategy under climate scenarios (incl. 2°C or lower),Not reported,No scenario analysis performed,n/a
+TCFD,Risk Management (a),Processes for identifying and assessing climate risks,Not reported,Company-level information; not in building-energy data,n/a
+TCFD,Risk Management (b),Processes for managing climate risks,Not reported,Company-level information; not in building-energy data,n/a
+TCFD,Risk Management (c),Integration into overall risk management,Not reported,Company-level information; not in building-energy data,n/a
+TCFD,Metrics and Targets (a),Metrics used to assess climate risks and opportunities,Partial,"Energy 2,161,685 GJ; 59.9% grid electricity; 6.15 kg CO2e/ft2. No physical- or transition-risk metrics",disclosure_energy.csv; inventory_summary_by_year.csv
+TCFD,Metrics and Targets (b),"Scope 1, Scope 2 and, if appropriate, Scope 3 GHG emissions, and related risks",Partial,"Scope 1 34,749 t; Scope 2 (location) 153,085 t; 2022-2025 trend (GHG Protocol). Scope 3 and related risks not assessed",Section 3
+TCFD,Metrics and Targets (c),Targets used and performance against them,Not reported,No targets set; change vs. base year shown instead,Section 9

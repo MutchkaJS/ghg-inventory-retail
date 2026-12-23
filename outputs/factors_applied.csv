@@ -1,0 +1,22 @@
+source,scope,activity_col,activity_unit,gas,value,unit,t_per_unit,factor_source,gwp,t_co2e_per_unit
+Natural gas,1,ng_mmbtu,MMBtu,CO2,53.06,kg/mmBtu,0.05306,"EPA GHG Emission Factors Hub 2025, Table 1",1,0.05306
+Natural gas,1,ng_mmbtu,MMBtu,CH4,1,g/mmBtu,1e-6,"EPA GHG Emission Factors Hub 2025, Table 1",28,2.8e-5
+Natural gas,1,ng_mmbtu,MMBtu,N2O,0.1,g/mmBtu,1.0000000000000001e-7,"EPA GHG Emission Factors Hub 2025, Table 1",265,2.6500000000000004e-5
+Fuel oil #1,1,fo1_mmbtu,MMBtu,CO2,73.25,kg/mmBtu,0.07325,"EPA GHG Emission Factors Hub 2025, Table 1",1,0.07325
+Fuel oil #1,1,fo1_mmbtu,MMBtu,CH4,3,g/mmBtu,3e-6,"EPA GHG Emission Factors Hub 2025, Table 1",28,8.400000000000001e-5
+Fuel oil #1,1,fo1_mmbtu,MMBtu,N2O,0.6,g/mmBtu,6e-7,"EPA GHG Emission Factors Hub 2025, Table 1",265,1.59e-4
+Fuel oil #2,1,fo2_mmbtu,MMBtu,CO2,73.96,kg/mmBtu,0.07396,"EPA GHG Emission Factors Hub 2025, Table 1",1,0.07396
+Fuel oil #2,1,fo2_mmbtu,MMBtu,CH4,3,g/mmBtu,3e-6,"EPA GHG Emission Factors Hub 2025, Table 1",28,8.400000000000001e-5
+Fuel oil #2,1,fo2_mmbtu,MMBtu,N2O,0.6,g/mmBtu,6e-7,"EPA GHG Emission Factors Hub 2025, Table 1",265,1.59e-4
+Fuel oil #4,1,fo4_mmbtu,MMBtu,CO2,75.04,kg/mmBtu,0.07504000000000001,"EPA GHG Emission Factors Hub 2025, Table 1",1,0.07504000000000001
+Fuel oil #4,1,fo4_mmbtu,MMBtu,CH4,3,g/mmBtu,3e-6,"EPA GHG Emission Factors Hub 2025, Table 1",28,8.400000000000001e-5
+Fuel oil #4,1,fo4_mmbtu,MMBtu,N2O,0.6,g/mmBtu,6e-7,"EPA GHG Emission Factors Hub 2025, Table 1",265,1.59e-4
+Fuel oil #5 & #6,1,fo56_mmbtu,MMBtu,CO2,75.1,kg/mmBtu,0.0751,"EPA GHG Emission Factors Hub 2025, Table 1",1,0.0751
+Fuel oil #5 & #6,1,fo56_mmbtu,MMBtu,CH4,3,g/mmBtu,3e-6,"EPA GHG Emission Factors Hub 2025, Table 1",28,8.400000000000001e-5
+Fuel oil #5 & #6,1,fo56_mmbtu,MMBtu,N2O,0.6,g/mmBtu,6e-7,"EPA GHG Emission Factors Hub 2025, Table 1",265,1.59e-4
+District steam,2,steam_mmbtu,MMBtu,CO2,66.33,kg/mmBtu,0.06633,"EPA GHG Emission Factors Hub 2025, Table 7",1,0.06633
+District steam,2,steam_mmbtu,MMBtu,CH4,1.25,g/mmBtu,1.25e-6,"EPA GHG Emission Factors Hub 2025, Table 7",28,3.5000000000000004e-5
+District steam,2,steam_mmbtu,MMBtu,N2O,0.125,g/mmBtu,1.25e-7,"EPA GHG Emission Factors Hub 2025, Table 7",265,3.3125e-5
+Grid electricity,2,elec_mwh,MWh,CO2,864.469,lb/MWh,0.3921170088269181,"EPA eGRID2023 Summary Tables rev2 (June 2025), Table 1, subregion NYCW",1,0.3921170088269181
+Grid electricity,2,elec_mwh,MWh,CH4,0.022,lb/MWh,9.979044007584073e-6,"EPA eGRID2023 Summary Tables rev2 (June 2025), Table 1, subregion NYCW",28,2.7941323221235406e-4
+Grid electricity,2,elec_mwh,MWh,N2O,0.002,lb/MWh,9.071858188712795e-7,"EPA eGRID2023 Summary Tables rev2 (June 2025), Table 1, subregion NYCW",265,2.4040424200088905e-4

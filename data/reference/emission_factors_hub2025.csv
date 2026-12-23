@@ -1,0 +1,22 @@
+fuel_key,hub_fuel,scope,gas,value,unit,hub_table,source
+natural_gas,Natural Gas,1,CO2,53.06,kg/mmBtu,Table 1,EPA GHG Emission Factors Hub 2025
+natural_gas,Natural Gas,1,CH4,1,g/mmBtu,Table 1,EPA GHG Emission Factors Hub 2025
+natural_gas,Natural Gas,1,N2O,0.1,g/mmBtu,Table 1,EPA GHG Emission Factors Hub 2025
+fuel_oil_1,Distillate Fuel Oil No. 1,1,CO2,73.25,kg/mmBtu,Table 1,EPA GHG Emission Factors Hub 2025
+fuel_oil_1,Distillate Fuel Oil No. 1,1,CH4,3,g/mmBtu,Table 1,EPA GHG Emission Factors Hub 2025
+fuel_oil_1,Distillate Fuel Oil No. 1,1,N2O,0.6,g/mmBtu,Table 1,EPA GHG Emission Factors Hub 2025
+fuel_oil_2,Distillate Fuel Oil No. 2,1,CO2,73.96,kg/mmBtu,Table 1,EPA GHG Emission Factors Hub 2025
+fuel_oil_2,Distillate Fuel Oil No. 2,1,CH4,3,g/mmBtu,Table 1,EPA GHG Emission Factors Hub 2025
+fuel_oil_2,Distillate Fuel Oil No. 2,1,N2O,0.6,g/mmBtu,Table 1,EPA GHG Emission Factors Hub 2025
+fuel_oil_4,Distillate Fuel Oil No. 4,1,CO2,75.04,kg/mmBtu,Table 1,EPA GHG Emission Factors Hub 2025
+fuel_oil_4,Distillate Fuel Oil No. 4,1,CH4,3,g/mmBtu,Table 1,EPA GHG Emission Factors Hub 2025
+fuel_oil_4,Distillate Fuel Oil No. 4,1,N2O,0.6,g/mmBtu,Table 1,EPA GHG Emission Factors Hub 2025
+fuel_oil_5_6,Residual Fuel Oil No. 6,1,CO2,75.1,kg/mmBtu,Table 1,EPA GHG Emission Factors Hub 2025
+fuel_oil_5_6,Residual Fuel Oil No. 6,1,CH4,3,g/mmBtu,Table 1,EPA GHG Emission Factors Hub 2025
+fuel_oil_5_6,Residual Fuel Oil No. 6,1,N2O,0.6,g/mmBtu,Table 1,EPA GHG Emission Factors Hub 2025
+district_steam,Steam and Heat,2,CO2,66.33,kg/mmBtu,Table 7,EPA GHG Emission Factors Hub 2025
+district_steam,Steam and Heat,2,CH4,1.25,g/mmBtu,Table 7,EPA GHG Emission Factors Hub 2025
+district_steam,Steam and Heat,2,N2O,0.125,g/mmBtu,Table 7,EPA GHG Emission Factors Hub 2025
+gwp,Carbon dioxide,,CO2,1,GWP-100 (AR5),Table 11,EPA GHG Emission Factors Hub 2025
+gwp,Methane,,CH4,28,GWP-100 (AR5),Table 11,EPA GHG Emission Factors Hub 2025
+gwp,Nitrous oxide,,N2O,265,GWP-100 (AR5),Table 11,EPA GHG Emission Factors Hub 2025

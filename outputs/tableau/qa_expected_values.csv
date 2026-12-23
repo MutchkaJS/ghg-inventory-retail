@@ -1,0 +1,30 @@
+page,metric,value,unit,source_file,display
+1,"Scope 1, reporting year",34748.825629041305,t CO2e,inventory_summary_by_year.csv," 34,749"
+1,"Scope 2 (location-based), reporting year",153085.41102537786,t CO2e,inventory_summary_by_year.csv,"153,085"
+1,"Scope 1 + 2, reporting year",187834.23665441916,t CO2e,inventory_summary_by_year.csv,"187,834"
+1,Scope 2 share of total,81.50027053216458,%,scope_by_year_long.csv,81.5
+1,Stores in boundary,264,stores,inventory_summary_by_year.csv,264
+1,Intensity,6.150273923951257,kg CO2e/ft2,inventory_summary_by_year.csv,6.15
+1,"All stores, change vs base year",15.1549353520519,%,inventory_summary_by_year.csv,15.2
+1,"Same-store panel, stores",124,stores,inventory_summary_by_year.csv,124
+1,"Same-store panel, change vs base year",11.503556232992796,%,inventory_summary_by_year.csv,11.5
+2,Grid electricity share of energy,59.90546517648112,%,energy_mix_long.csv,59.9
+2,Grid electricity share of emissions,75.19216149419731,%,emissions_by_source_year.csv,75.2
+3,"Top 10 stores, share of total",31.713339820663375,%,store_pareto_by_year.csv,31.7
+4,Prior-year total,194817.0206194314,t CO2e,waterfall_2024_2025.csv,"194,817"
+4,"Continuing stores, change",631.8926355387315,t CO2e,waterfall_2024_2025.csv,    632
+4,Reporting-year total,187834.23665441916,t CO2e,waterfall_2024_2025.csv,"187,834"
+4,Change in total,-3.584278182065448,%,waterfall_2024_2025.csv,-3.6
+5,"Electricity missing, base year",6.2,% of records,dq_report_by_year.csv,6.2
+5,"Electricity missing, reporting year",36.2,% of records,dq_report_by_year.csv,36.2
+6,Outdated grid factor overstatement,12.769649324468734,%,grid_factor_long.csv,12.8
+6,Outdated grid factor overstatement,18035.421419476188,t CO2e,grid_factor_long.csv," 18,035"
+6,"Scope 1 within 2% of Portfolio Manager, lowest year",97.435897435897445,% of stores,pm_reconciliation_long.csv,97.4
+6,"Scope 1 within 2% of Portfolio Manager, highest year",99.58333333333331,% of stores,pm_reconciliation_long.csv,99.6
+7,"Double-counted store-years, all years",11,records,double_count_records.csv,11
+7,"Double count avoided, reporting year",7543.019931591924,t CO2e,double_count_by_year.csv,"  7,543"
+7,"Double count avoided, reporting year",4.0157854424961466,%,double_count_by_year.csv,4.0
+8,Content index items,42,items,content_index_for_tableau.csv,42
+8,Reported,24,items,content_index_for_tableau.csv,24
+8,Partial,6,items,content_index_for_tableau.csv,6
+8,Not reported,12,items,content_index_for_tableau.csv,12

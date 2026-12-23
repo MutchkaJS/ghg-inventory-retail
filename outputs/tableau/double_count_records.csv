@@ -1,0 +1,12 @@
+year,removed_property_id,removed_name,address,gfa_ft2,elec_mwh,removed_t,kept_property_id,kept_name,reason
+2022,26617335,9 Ninth Avenue,9 Ninth Avenue,58659,1464.6009,575.3111987737806,6699313,William Gottlieb Management,"R5 duplicate energy record (same building, two IDs)"
+2022,11934119,URA Group - 2952 3rd Avenue,2952 3rd Avenue,100126,1275.3098,553.2638329227306,26619473,2952 Third Avenue,"R5 duplicate energy record (same building, two IDs)"
+2022,11910679,URA Group - 529 Broadway,529 Broadway,44243,1328.3807,521.5711821676753,26618491,529 Broadway,"R5 duplicate energy record (same building, two IDs)"
+2023,33665504,1007 Flatbush Avenue,1007 FLATBUSH AVENUE,141599,2949.1258,1157.935394474785,6778571,ACHS Management: 1007-1011 Flatbush,"R5 duplicate energy record (same building, two IDs)"
+2023,26617335,9 Ninth Avenue,9 Ninth Avenue,58659,1997.9844,784.7258369121702,6699313,William Gottlieb Management,"R5 duplicate energy record (same building, two IDs)"
+2024,36343542,70-74 Bowery,70-74 Bowery,37010,732.5892,328.41744700598474,33974375,70 Bowery,"R5 duplicate energy record (same building, two IDs)"
+2024,54164696,1726 MCDONALD AVE.,1726 MCDONALD AVE.,34800,500.8745,221.787428936666,58765694,1726 - 1766 McDonald Ave - Parent Property,"R5 duplicate energy record (same building, two IDs)"
+2025,18083723,Staten Island Mall Phase I,2655 Richmond Avenue,1040977,17289.813899999997,6788.617657033185,35133725,Staten Island Mall Parent,"R5 duplicate energy record (same building, two IDs)"
+2025,36343542,70-74 Bowery,70-74 Bowery,55481,770.6163,348.87437255792054,33974375,70 Bowery,"R5 duplicate energy record (same building, two IDs)"
+2025,54164696,1726 MCDONALD AVE.,1726 MCDONALD AVE.,38280,515.9099,228.47506315283403,58765694,1726 - 1750 McDonald Ave - Parent Property,"R5 duplicate energy record (same building, two IDs)"
+2025,125573181,Chelsea Operating Inc - 521 West 21 st (1 Lot Campus),521 West 21 st,34981,327.2089,177.05283884798428,6778499,Chelsea Operating Inc - 521 West 21 st,"R5 duplicate energy record (same building, two IDs)"

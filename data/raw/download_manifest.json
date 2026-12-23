@@ -1,0 +1,31 @@
+{
+  "generated_utc": "2026-12-17T01:10:41Z",
+  "files": [
+    {
+      "name": "ll84_retail_store_raw.csv",
+      "source_page": "https://data.cityofnewyork.us/Environment/NYC-Building-Energy-and-Water-Data-Disclosure-for-/5zyy-y8am",
+      "api": "https://data.cityofnewyork.us/resource/5zyy-y8am.csv",
+      "filter": "primary_property_type_self='Retail Store'",
+      "rows": 1471,
+      "rows_by_year": {
+        "2022": 309,
+        "2023": 309,
+        "2024": 414,
+        "2025": 439
+      },
+      "sha256": "bea3d486637cf6395747cfef05a4677a38f40ba1713754f8058c9d33fffc7df8"
+    },
+    {
+      "name": "ghg-emission-factors-hub-2025.xlsx",
+      "source_page": "https://www.epa.gov/climateleadership/ghg-emission-factors-hub",
+      "url": "https://www.epa.gov/system/files/other-files/2025-01/ghg-emission-factors-hub-2025.xlsx",
+      "sha256": "43afb91d79b2ae765b3a447549d9e1021a144a407cec5eb804be9fcf69a668a7"
+    },
+    {
+      "name": "egrid2023_summary_tables_rev2.xlsx",
+      "source_page": "https://www.epa.gov/egrid/summary-data",
+      "url": "https://www.epa.gov/system/files/documents/2025-06/summary_tables_rev2.xlsx",
+      "sha256": "3c8c429110f08ccdc9b32707eb0784e3528a3ecd2706637168dc11457c5f1a47"
+    }
+  ]
+}
